@@ -3,9 +3,45 @@ In the <strong>Main</strong> panel, use the dropdown "<strong>Light type</strong
 
 ![blender_2019-07-21_15-15-31](https://user-images.githubusercontent.com/10100090/61591733-6fdcde00-abca-11e9-930f-18314df233b5.jpg)
 
+<dl>
+<dt>Position : Accurate / Normal / Estimated (Default)</dt> 
+<dd>Method used to compute the light position: </dd> 
+<ul>
+
+![Reflection_Type](https://user-images.githubusercontent.com/10100090/61591965-20e47800-abcd-11e9-9449-6e43ce8b2142.jpg)
+
+<li><strong>Accurate</strong>   : The light will be positioned accurately so it's reflection will always be under your pointer.</li>
+<li><strong>Normal</strong> : The light will be positioned perpendicular to the normal of the face under your pointer.</li>
+<li><strong>Estimated</strong> : The light will be positioned always facing the direction from your pointer to the center of the bounding box of the object.</li>
+</ul>
+
+
+
 ## Options :
 
-The blender lamps options and the panel (mesh light) have some differences : 
-| Blender lights | Mesh ligh |
-|----------------|-----------|
-|![blender lamps options](https://user-images.githubusercontent.com/10100090/28250100-f4ace348-6a61-11e7-8b9f-e5d0ad247e61.jpg) |  ![mesh light options](https://user-images.githubusercontent.com/10100090/28249936-6c592c2e-6a5f-11e7-896d-509bba3cc82f.jpg) |
+The blender lamps options and the softbox (mesh light) have some differences : 
+
+| Point/Sun | Spot | Area| Softbox |
+|-----------|------|-----|-----------|
+|![Point_Sun_Options](https://user-images.githubusercontent.com/10100090/61591942-addb0180-abcc-11e9-94ae-4c2c08e4e0b6.jpg) |  ![Spot_Options](https://user-images.githubusercontent.com/10100090/61591862-e4fce300-abcb-11e9-86f9-d57e02a97fae.jpg) | ![Area_Options](https://user-images.githubusercontent.com/10100090/61591882-1675ae80-abcc-11e9-85d1-a3cd0c5a8c87.jpg) | ![Softbox_Options](https://user-images.githubusercontent.com/10100090/61591835-8d5e7780-abcb-11e9-9b15-717f6dbfe9bf.jpg) |
+
+<dt>Target : object that will always be targeted.</dt>
+<dd>This is useful if you want the light to react to only one object and ignore all the others.</dd>
+
+![Target_Option](https://user-images.githubusercontent.com/10100090/61592248-25ab2b00-abd1-11e9-92ad-b93f58e758f5.gif)
+
+<dt>Range :</dt>
+<dd>Increase or decrease the distant of your light from the targeted object.</dd> 
+
+<dt>Scale xy:</dt>
+<ul>
+<li><strong>Mesh light (panel) // Area light</strong> : Scale your light on the X or Y axis.</li>
+<li><strong>Point // Sun</strong> : Soften or harden the shadow of the light.</li>
+<li><strong>Spot </strong> :</li>
+<ul>
+<li><strong>Scale X/Y</strong> : Scale the size of the cone.</li>
+<li><strong>Shadow size</strong> : Soften or harden the shadow of the light.</li>
+<li><strong>Blend</strong> : Soften the edges of the cone.</li>
+</ul>
+</ul>
+</dl>
