@@ -42,3 +42,6 @@
 <dd>In the <strong><b><i>Lumiere</i></b></strong> add-on panel, you will see some standard informations :</dd>
 
 ![blender_2019-07-20_23-08-19](https://user-images.githubusercontent.com/10100090/61584143-50e73900-ab43-11e9-9a35-964460ed42a1.jpg)
+
+In the <strong>Outliner</strong>, you will see a new Collection called <strong>Lumiere</strong>. Your light will be added in this new collection:
+![blender_2019-07-21_08-23-31](https://user-images.githubusercontent.com/10100090/61587809-f379d900-ab90-11e9-8395-90a9ded715b0.jpg)
