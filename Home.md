@@ -36,12 +36,14 @@
 
 
 <dl>
-<dd>Nothing happened, because you have to tell <strong><b><i>Lumiere</i></b></strong> where to position your new light. <strong><b><i>Lumiere</i></b></strong> should be write in the bottom of your 3DView. This mean that you are in interactive mode.</dd>
+<dd>Nothing happened, because you have to tell <strong><b><i>Lumiere</i></b></strong> where to position your new light. You are now in interactive mode, "<strong><b>- Lumiere - </b></strong>" should be written in the bottom of your 3DView. To exit from the interactive mode, use <strong>"Right Click"</strong> or <strong>"Escape"</strong>.</dd>
 <dd>Now click on a object to add your light. Your light will be created and positioned automatically based on the angle of the center of the bounding box of the targeted object. The light will be automatically parented to the targeted object.</dd>
-<dd>You are now in interactive mode. To exit from the interactive mode, use <strong>"Right Click"</strong> or <strong>"Escape"</strong>.</dd>
+
 <dd>In the <strong><b><i>Lumiere</i></b></strong> add-on panel, you will see some standard informations :</dd>
 
 ![blender_2019-07-20_23-08-19](https://user-images.githubusercontent.com/10100090/61584143-50e73900-ab43-11e9-9a35-964460ed42a1.jpg)
 
 In the <strong>Outliner</strong>, you will see a new Collection called <strong>Lumiere</strong>. Your light will be added in this new collection:
+
 ![blender_2019-07-21_08-23-31](https://user-images.githubusercontent.com/10100090/61587809-f379d900-ab90-11e9-8395-90a9ded715b0.jpg)
+
