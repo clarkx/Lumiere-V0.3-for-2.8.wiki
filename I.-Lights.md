@@ -34,14 +34,24 @@ The blender lamps options and the softbox (mesh light) have some differences :
 <dd>Increase or decrease the distant of your light from the targeted object.</dd> 
 
 <dt>Scale xy:</dt>
+<dd><strong>Softbox // Area </strong> : Scale your light on the X or Y axis.</dd> 
+
+<dt>Keep ratio:</dt>
+<dd><strong>Softbox // Area </strong> : The strength of the light will be adjusted accordingly to the size of your light. Useful for adjusting hard or soft shadows. </dd> 
+
+<dt>Cone size:</dt>
+<dd><strong>Spot</strong> : Scale the size of the cone.</dd> 
+
+<dt>Blend:</dt>
+<dd><strong>Spot</strong> : Soften the edges of the cone.</dd> 
+
+<dt>Shadow:</dt>
+<dd><strong>Point // Sun // Spot</strong> : Soften or harden the shadow of the light.</dd> 
+
+<dl>
+<dt>All lights:</dt>
 <ul>
-<li><strong>Mesh light (panel) // Area light</strong> : Scale your light on the X or Y axis.</li>
-<li><strong>Point // Sun</strong> : Soften or harden the shadow of the light.</li>
-<li><strong>Spot </strong> :</li>
-<ul>
-<li><strong>Scale X/Y</strong> : Scale the size of the cone.</li>
-<li><strong>Shadow size</strong> : Soften or harden the shadow of the light.</li>
-<li><strong>Blend</strong> : Soften the edges of the cone.</li>
+<li><strong>Rotation</strong> : Rotation angle around the target on the Z axis.</li>
+<li><strong>Tilt</strong> :Rotation angle of the light on it's local Z axis.</li>
+<li><strong>Pitch</strong> :Inclination angle of the light around the target.</li>
 </ul>
-</ul>
-</dl>
