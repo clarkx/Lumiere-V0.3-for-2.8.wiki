@@ -6,7 +6,6 @@ Each icon give you acces to the material option of the light.
 ### Color: ![Material_Color](https://user-images.githubusercontent.com/10100090/61596493-c535e100-ac04-11e9-9047-467610cbfe82.jpg)
 ![Color_Options](https://user-images.githubusercontent.com/10100090/61596558-8a807880-ac05-11e9-9697-8ce5b45645f8.jpg)
 <dl>
-
 <dt>Linear :</dt>
 <dd>Gradient apply from left to right.</dd>
 <dt>Reflector : Softbox</dt>
@@ -24,8 +23,24 @@ Each icon give you acces to the material option of the light.
 
 <dl>
 <dt>Texture filename : </dt>
-<dd>Use an image texture to emit light, think about a TV screen. Can be useful with an .hdr or .exr texture with exposure value. Open a texture using the folder icon</dd>
+<dd>Use an image texture for the reflection or to emit light. Can be useful with an .hdr or .exr texture with exposure value. Open a texture using the folder icon.</dd>
 <dt>Scale :</dt>
 <dd>Scale the texture.</dd>
 <dt>Bias:</dt>
 <dd>Invert the color texture. Useful for a black and white texture.</dd>
+<dt>Reflection only:</dt>
+<dd>Use this texture only for the reflection (by default). Toggle off to use the texture with the lighting.</dd>
+</dl>
+
+### IES: ![Material_IES](https://user-images.githubusercontent.com/10100090/61648745-5746f380-acb0-11e9-81c2-40a1f9e45216.jpg)
+
+![IES_options](https://user-images.githubusercontent.com/10100090/61648695-38e0f800-acb0-11e9-9f62-ca86fea919b7.jpg)
+
+<dl>
+<dt>IESfilename : </dt>
+<dd>Use a IES Photometric file for the reflection or to emit light. Open a IES Photometric file using the folder icon.</dd>
+<dt>Scale :</dt>
+<dd>Scale the texture.</dd>
+<dt>Reflection only:</dt>
+<dd>Use this texture only for the reflection (by default). Toggle off to use the texture with the lighting.</dd>
+</dl>
