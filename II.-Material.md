@@ -1,7 +1,7 @@
 # Lights material:
 Each icon give you acces to the material option of the light.
 
-![Material](https://user-images.githubusercontent.com/10100090/61595126-92372180-abf3-11e9-8e54-868c692959a6.jpg)
+![Material_List](https://user-images.githubusercontent.com/10100090/61746819-cf8ae300-ad9c-11e9-8f34-e01678ed17de.jpg)
 
 ### Color: ![Material_Color](https://user-images.githubusercontent.com/10100090/61596493-c535e100-ac04-11e9-9047-467610cbfe82.jpg)
 ![Color_Options](https://user-images.githubusercontent.com/10100090/61596558-8a807880-ac05-11e9-9697-8ce5b45645f8.jpg)
@@ -19,7 +19,7 @@ Each icon give you acces to the material option of the light.
 
 ### Texture : ![Material_Texture](https://user-images.githubusercontent.com/10100090/61596715-6b82e600-ac07-11e9-9d08-a9e4fec3907e.jpg)
 
-![Texture_Options](https://user-images.githubusercontent.com/10100090/61596727-8d7c6880-ac07-11e9-86fa-8b9a07b35e52.jpg)
+![Texture_Options](https://user-images.githubusercontent.com/10100090/61747597-7e7bee80-ad9e-11e9-9af1-7cc36b7c98b9.jpg)
 
 <dl>
 <dt>Texture filename : </dt>
@@ -32,15 +32,37 @@ Each icon give you acces to the material option of the light.
 <dd>Use this texture only for the reflection (by default). Toggle off to use the texture with the lighting.</dd>
 </dl>
 
-### IES: ![Material_IES](https://user-images.githubusercontent.com/10100090/61648745-5746f380-acb0-11e9-81c2-40a1f9e45216.jpg)
+### IES: ![Material_IES](https://user-images.githubusercontent.com/10100090/61746930-14af1500-ad9d-11e9-82dd-3c19365332ab.jpg)
 
-![IES_options](https://user-images.githubusercontent.com/10100090/61648695-38e0f800-acb0-11e9-9f62-ca86fea919b7.jpg)
+![IES_Options](https://user-images.githubusercontent.com/10100090/61747030-50e27580-ad9d-11e9-91e2-5dcfc6251e7a.jpg)
 
 <dl>
-<dt>IESfilename : </dt>
+<dt>IES filename : </dt>
 <dd>Use a IES Photometric file for the reflection or to emit light. Open a IES Photometric file using the folder icon.</dd>
 <dt>Scale :</dt>
 <dd>Scale the texture.</dd>
 <dt>Reflection only:</dt>
 <dd>Use this texture only for the reflection (by default). Toggle off to use the texture with the lighting.</dd>
 </dl>
+
+### Options: ![Material_Options](https://user-images.githubusercontent.com/10100090/61747126-7ff8e700-ad9d-11e9-951f-2ae08a633a8d.jpg)
+
+![Options](https://user-images.githubusercontent.com/10100090/61747192-a0c13c80-ad9d-11e9-8aa7-83367cb62f25.jpg)
+
+<dl>
+<dt>Falloff : </dt>
+<dd>Define how light intensity decreases over distance: </dd>
+<ul>
+<li><strong>Quadratic</strong>: leave strength unmodified if smooth is 0.0 and corresponds to reality.</li>
+<li><strong>Linear</strong>   : distance to the light have a slower decrease in intensity.</li>
+<li><strong>Constant</strong> : distance to the light have no influence on its intensity.</li>
+</ul>
+<dt>Smooth : 0.0 --> no smoothing // higher values smooth more.</dt>
+<dd>Smooth intensity of light near light sources. This can avoid harsh highlights, and reduce global illumination noise.</dd>
+<dt>MIS : Multiple Important Sample</dt>
+<dd>This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the <strong>MIS</strong> is enable on the two lights.</dd> 
+</dl>
+
+
+
+ 
