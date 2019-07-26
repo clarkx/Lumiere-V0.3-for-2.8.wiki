@@ -63,6 +63,5 @@ Each icon give you acces to the material option of the light.
 <dd>This is especially useful on large objects that emit little light compared to other light sources. For example if you mix a large panel ambient light for soft shadows and a tiny panel key light for very harsh shadows, this will result with a lot of noise if the <strong>MIS</strong> is enable on the two lights.</dd> 
 </dl>
 
-
-
+![MIS_Option](https://user-images.githubusercontent.com/10100090/61969642-50372280-afdb-11e9-905d-a4c3fd538dcf.gif)
  
