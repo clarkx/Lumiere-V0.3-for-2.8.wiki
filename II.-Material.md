@@ -19,15 +19,22 @@ Each icon give you acces to the material option of the light.
 
 ### Texture : ![Material_Texture](https://user-images.githubusercontent.com/10100090/61596715-6b82e600-ac07-11e9-9d08-a9e4fec3907e.jpg)
 
-![Texture_Options](https://user-images.githubusercontent.com/10100090/61747597-7e7bee80-ad9e-11e9-9af1-7cc36b7c98b9.jpg)
+![Texture_Options](https://user-images.githubusercontent.com/10100090/62415479-7cc9ea80-b62a-11e9-9fb9-c4e23f80ec0e.jpg)
 
 <dl>
 <dt>Texture filename : </dt>
 <dd>Use an image texture for the reflection or to emit light. Can be useful with an .hdr or .exr texture with exposure value. Open a texture using the folder icon.</dd>
 <dt>Scale :</dt>
 <dd>Scale the texture.</dd>
-<dt>Bias:</dt>
+<dt>Invert:</dt>
 <dd>Invert the color texture. Useful for a black and white texture.</dd>
+<dt>Repeat:</dt>
+<dd>Defines how the image is extrapolated past the original bounds:</dd>
+<ul>
+<li><strong>Repeat</strong>: Will repeat the image horizontally and vertically giving tiled-looking result..</li>
+<li><strong>Extend</strong>: Will extend the image by repeating pixels on its edges.</li>
+<li><strong>Clip</strong>: Clip to the original image size and set all the exterior pixels values to transparent black.</li>
+</ul>
 <dt>Reflection only:</dt>
 <dd>Use this texture only for the reflection (by default). Toggle off to use the texture with the lighting.</dd>
 </dl>
