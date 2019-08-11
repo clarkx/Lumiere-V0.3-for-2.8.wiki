@@ -37,7 +37,11 @@
 
 <dl>
 <dd>Nothing happened, because you have to tell <strong><b><i>Lumiere</i></b></strong> where to position your new light. You are now in interactive mode, "<strong><b>- Lumiere - </b></strong>" should be written in the bottom of your 3DView. To exit from the interactive mode, use <strong>"Right Click"</strong> or <strong>"Escape"</strong>.</dd>
-<dd>Now click on a object to add your light. Your light will be created and positioned automatically based on the angle of the center of the bounding box of the targeted object. The light will be automatically parented to the targeted object.</dd>
+<dd>Now click on a object to add your light. Your light will be created and positioned automatically based on the angle of the center of the bounding box of the targeted object and will be automatically parented to the targeted object.</dd>
+
+#### Interactive mode : Use the gizmo or the mouse icon to enter the interactive mode.
+
+![Interactive_mode2](https://user-images.githubusercontent.com/10100090/62834526-4144a700-bc4e-11e9-9f02-fcdb97a5c4db.gif)
 
 <dd>In the <strong><b><i>Lumiere</i></b></strong> add-on panel, you will see some standard informations :</dd>
 
