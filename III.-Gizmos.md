@@ -26,7 +26,7 @@
 
 <dl>
 <dt>Estimated manual mode:</dt>
-<dd>Click on the little car icon to unable the manual mode. This will allow you to move the targeted point of the light using the arrows.</dd> 
+<dd>Click on the little car icon to enable the manual mode. This will allow you to move the targeted point of the light using the arrows.</dd> 
 </dl>
 
 ![Gizmo_Estimated](https://user-images.githubusercontent.com/10100090/66547604-e17c5680-eb3f-11e9-94d0-3d848eea0b8e.gif)
