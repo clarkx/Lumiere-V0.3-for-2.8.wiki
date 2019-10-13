@@ -4,6 +4,10 @@
 ****
 
 ## Installation :
+- Download the zip file ready to insyall directly from this link : https://github.com/clarkx/Lumiere-for-2.81/raw/master/Zip/Lumiere.zip
+
+or
+
 - Click on the "Clone or download" button
 - Click on "Download ZIP",
 - Rename the zip file "Lumiere",
