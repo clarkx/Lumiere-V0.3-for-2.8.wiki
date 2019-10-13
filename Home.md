@@ -4,15 +4,20 @@
 ****
 
 ## Installation :
-- Download the zip file ready to insyall directly from this link : https://github.com/clarkx/Lumiere-for-2.81/raw/master/Zip/Lumiere.zip
+- Download the zip file ready to install directly from this link : https://github.com/clarkx/Lumiere-for-2.81/raw/master/Zip/Lumiere.zip
 
 or
 
 - Click on the "Clone or download" button
 - Click on "Download ZIP",
-- Rename the zip file "Lumiere",
+- In the zip file rename the directory "Lumiere-for-2.81-master" to "Lumiere"
+- Then rename the zip file "Lumiere-for-2.81-master.zip" "Lumiere.zip".
+
+Then 
+
 - In the blender preferences, click on the "Add-ons" tab then on "Install..." and select the zip file,
 - A new tab "Lumiere" should appear.
+
 ****
 
 ## What is <strong><b>_Lumiere_</b></strong>.
