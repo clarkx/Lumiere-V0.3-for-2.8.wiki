@@ -30,3 +30,10 @@
 </dl>
 
 ![Gizmo_Estimated](https://user-images.githubusercontent.com/10100090/66547604-e17c5680-eb3f-11e9-94d0-3d848eea0b8e.gif)
+
+<dl>
+<dt>Shadow helper:</dt>
+<dd>Click on the little dot to enable the shadow helper. This will allow you to move the shadow of your object.</dd> 
+</dl>
+
+![Shadow_Gizmo](https://user-images.githubusercontent.com/10100090/70058592-7c912a00-15df-11ea-8068-af5e534e2399.gif)
